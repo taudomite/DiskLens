@@ -1,5 +1,7 @@
 # DiskLens for Windows
 
+**[Xem trang giới thiệu và dùng thử trên trình duyệt](https://taudomite.github.io/DiskLens/)** · [Website and browser demo](https://taudomite.github.io/DiskLens/)
+
 Phân tích dung lượng, tìm tệp lớn và kiểm tra dữ liệu trùng lặp trên Windows x64. Giao diện hỗ trợ tiếng Việt, English, 简体中文 và 日本語.
 
 ## Tải DiskLens 0.4.0 cho Windows x64
