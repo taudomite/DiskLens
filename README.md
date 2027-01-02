@@ -2,9 +2,9 @@
 
 Phân tích dung lượng, tìm tệp lớn và kiểm tra dữ liệu trùng lặp trên Windows x64. Giao diện hỗ trợ tiếng Việt, English, 简体中文 và 日本語.
 
-## Tải DiskLens 0.3.0 cho Windows x64
+## Tải DiskLens 0.4.0 cho Windows x64
 
-[Tải MSI](https://github.com/taudomite/DiskLens/releases/download/v0.3.0/DiskLens-0.3.0-win-x64.msi) · [Tải ZIP](https://github.com/taudomite/DiskLens/releases/download/v0.3.0/DiskLens-0.3.0-win-x64.zip) · [SHA-256](https://github.com/taudomite/DiskLens/releases/download/v0.3.0/SHA256SUMS.txt)
+[Tải MSI](https://github.com/taudomite/DiskLens/releases/download/v0.4.0/DiskLens-0.4.0-win-x64.msi) · [Tải ZIP](https://github.com/taudomite/DiskLens/releases/download/v0.4.0/DiskLens-0.4.0-win-x64.zip) · [SHA-256](https://github.com/taudomite/DiskLens/releases/download/v0.4.0/SHA256SUMS.txt)
 
 **[Bản mới nhất](https://github.com/taudomite/DiskLens/releases/latest)** · [Tất cả phiên bản](https://github.com/taudomite/DiskLens/releases)
 
@@ -14,13 +14,13 @@ Phân tích dung lượng, tìm tệp lớn và kiểm tra dữ liệu trùng l�
 
 Bản thử nghiệm. Chỉ thử thao tác xóa và di chuyển với dữ liệu dùng một lần. EXE và MSI chưa có chữ ký Authenticode được Windows tin cậy. Các bản cũ có thể chứa liên kết tải nội bộ. Hãy dùng trang Releases ở trên.
 
-## Thử DiskLens 0.3.0 trên Windows x64
+## Thử DiskLens 0.4.0 trên Windows x64
 
 - Vào **Cài đặt** để chọn chế độ trước khi quét. Chế độ nhanh bỏ qua định danh dùng cho thao tác ghi. Chế độ sâu đo thêm dung lượng cấp phát, hardlink, tệp nén, tệp thưa và luồng dữ liệu phụ. Loại trừ theo tên đầy đủ, ví dụ `target;node_modules`. Có thể kéo một thư mục từ Explorer vào cửa sổ.
-- Nhấn **Ctrl+K** để chuyển màn hình. Trong bảng, dùng menu **⋯** để ghim thư mục, mở các nhánh, lưu truy vấn hoặc đặt thư mục hiện tại làm gốc mới. Dùng **Ctrl+F** và thử `type:video size:>1GB`, `age:>30d ext:zip`, `regex:report` hoặc `empty:true`. Chạy tìm tệp trùng trước khi dùng `duplicate:true`.
-- Trong **Bản đồ dung lượng**, chọn bản đồ khối hoặc biểu đồ vòng. Di chuột lên vùng để xem đường dẫn và dung lượng, bấm thư mục để đi sâu. Màu có thể thể hiện loại tệp, rủi ro hoặc tuổi tệp.
+- Nhấn **Ctrl+K** để chuyển màn hình hoặc chạy lệnh quét, xuất báo cáo, đổi giao diện. Có thể gõ tiếng Việt không dấu. Trong bảng, dùng mũi tên để di chuyển, Enter để mở, Backspace để lên thư mục cha, Space để chọn và Ctrl+A để chọn hết. Trong bảng, dùng menu **⋯** để ghim thư mục, mở các nhánh, lưu truy vấn hoặc đặt thư mục hiện tại làm gốc mới. Dùng **Ctrl+F** và thử `type:video size:>1GB`, `age:>30d ext:zip`, `regex:report` hoặc `empty:true`. Chạy tìm tệp trùng trước khi dùng `duplicate:true`.
+- Trong **Bản đồ dung lượng**, chọn bản đồ khối hoặc biểu đồ vòng. Di chuột lên vùng để xem đường dẫn và dung lượng, bấm thư mục để đi sâu. Bản đồ khối hiện hai cấp thư mục. Màu có thể thể hiện loại tệp, rủi ro hoặc tuổi tệp.
 - Trong **Lịch sử**, lưu hai lần quét chi tiết cùng đường dẫn rồi chọn mã bản cũ để so với bản chi tiết mới nhất. Chỉ dùng các lần quét không bỏ sót mục. Nhật ký dọn dẹp hiển thị riêng theo gốc quét.
-- Theo dõi ổ đĩa và quét lại định kỳ chỉ chạy khi mở ứng dụng. Danh sách ứng dụng đọc thông tin đăng ký Windows khi bạn yêu cầu. Việc gỡ cài đặt thực hiện bên ngoài DiskLens.
+- Theo dõi ổ đĩa và quét lại định kỳ chỉ chạy khi mở ứng dụng. Danh sách ứng dụng đọc thông tin đăng ký Windows khi bạn mở trang đó. Việc gỡ cài đặt thực hiện bên ngoài DiskLens.
 - Xuất CSV, JSON, HTML, XLSX hoặc PDF. PDF chỉ tổng hợp theo loại tệp. Đặt tên mới trên ổ cục bộ và kiểm tra dữ liệu riêng tư trước khi chia sẻ.
 
 ### Chạy từ PowerShell
