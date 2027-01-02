@@ -1,0 +1,44 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DiskLens • Phân tích dung lượng ổ đĩa cho Windows</title><link rel="icon" href="app-icon-128.png">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#102e33;font:16px/1.6 "Segoe UI",sans-serif;background:radial-gradient(ellipse 65% 48% at 85% 28%,#c7f4e9,transparent),#f6faf9}main,nav,footer{width:min(1240px,91%);margin:auto}nav,footer,.row,nav strong{display:flex;align-items:center;gap:16px}nav{height:88px;border-bottom:1px solid #13332e1c}nav strong{font-size:24px;margin-right:auto;gap:10px}a{color:inherit;text-decoration:none;font-weight:600}a:hover{text-decoration:underline}a:focus-visible{outline:3px solid #df8d26;outline-offset:4px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:#007868;color:white;padding:13px 20px;border-radius:12px;transition:.2s}.btn:hover{background:#005f54;text-decoration:none;transform:translateY(-2px)}.btn:active{transform:none}.alt{color:#143730;background:#fff;border:1px solid #bed5cf}.alt:hover{background:#eff9f7}nav .btn{padding:8px 18px}section{display:grid;grid-template-columns:43% 57%;align-items:center;padding:80px 0 68px}article{padding-right:28px}.tag{display:inline-block;background:#dbf4eb;padding:5px 14px;border-radius:50px;color:#006655;font-weight:600;font-size:14px}h1{font-size:clamp(38px,4vw,62px);letter-spacing:-.045em;line-height:1.12;margin:22px 0}em{font-style:normal;color:#007868}p,small,footer{color:#50666a}article p{font-size:18px;max-width:450px}.row{flex-wrap:wrap;gap:10px;margin:26px 0 12px}small{display:block}small a{text-decoration:underline}aside{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}aside div{background:#ffffffba;border:1px solid #dce9e5;border-radius:18px;padding:25px}h2{font-size:20px;margin:0}aside p{margin:8px 0 0}.news{font-size:26px;margin:44px 0 18px}footer{justify-content:space-between;padding:35px 0;font-size:14px} @media(max-width:930px){section,aside{grid-template-columns:1fr}section{padding:38px 0;gap:36px}article{padding:0}nav>a:first-of-type{display:none}footer{flex-wrap:wrap}}@media(prefers-reduced-motion:reduce){.btn{transition:none;transform:none!important}}
+</style><link rel="stylesheet" href="experience.css">
+<nav>
+  <strong><img src="app-icon-128.png" width="40" alt="">DiskLens</strong>
+  <a href="#features">Tính năng</a>
+  <a class="btn alt github-star" href="https://github.com/taudomite/DiskLens" title="Star taudomite/DiskLens (GitHub)" rel="noopener noreferrer" target="_blank" aria-label="Star DiskLens trên GitHub (mở trong thẻ mới)">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.5 7.1 1-5.1 5 1.2 7.1-6.3-3.4-6.3 3.4 1.2-7.1-5.1-5 7.1-1z"/></svg>
+    <span>Star <span>trên GitHub</span></span><b>0</b>
+  </a>
+  <a class="btn" href="#download">Tải xuống ↓</a>
+</nav>
+<main><section><article><span class="tag">Windows x64　·　Bản thử nghiệm 0.4.0</span>
+<h1>Ổ đĩa đầy? <em>Tìm ngay tệp chiếm chỗ.</em></h1>
+<p>Quét ổ đĩa, tìm tệp lớn và so sánh nội dung trùng lặp. DiskLens xử lý dữ liệu ngay trên máy và để bạn quyết định tệp nào cần giữ.</p>
+</article><div class="downloads"><div class="row" id="download"><a class="btn" href="https://github.com/taudomite/DiskLens/releases/download/v0.4.0/DiskLens-0.4.0-win-x64.msi">↓ Tải bộ cài MSI</a><a class="btn alt" href="https://github.com/taudomite/DiskLens/releases/download/v0.4.0/DiskLens-0.4.0-win-x64.zip">↓ Portable ZIP</a></div>
+<small>Tự kiểm tra cập nhật mỗi 10 phút · <a href="https://github.com/taudomite/DiskLens/releases/download/v0.4.0/SHA256SUMS.txt">Kiểm tra SHA-256</a><br>EXE và MSI chưa ký Authenticode. Chỉ thử thao tác xóa, di chuyển trên tệp tạm.</small></div>
+<div id="experience" role="region" aria-label="Trải nghiệm DiskLens với dữ liệu ảo">
+  <div class="controls"><strong>Trải nghiệm trên ổ đĩa ảo</strong><span id="hint">Chọn một mục để tự khám phá.</span><button id="play">Tạm dừng</button><button id="reset" aria-label="Phát lại từ đầu" title="Phát lại từ đầu">↻</button><button id="restore-sample">Đặt lại dữ liệu</button></div>
+  <div class="window">
+    <div class="sidebar">
+      <div class="brand"><img src="app-icon-128.png" width="34" alt=""><div>DiskLens<small>Không gian lưu trữ</small></div></div>
+      <div id="tabs"></div>
+      <div class="local"><img src="icons/shield.svg" width="17" alt=""><div>Xử lý cục bộ<small>Chỉ dùng dữ liệu ảo</small></div></div>
+    </div>
+    <div class="workspace">
+      <header><img src="icons/drive.svg" alt="" width="16"><span>Không gian lưu trữ　›</span><b id="page"></b>
+        <input id="find" type="search" aria-label="Tìm trong dữ liệu ảo" placeholder="Tìm tệp hoặc thư mục">
+        <button id="theme" title="Đổi giao diện" aria-label="Đổi giao diện"></button>
+        <button class="accent" id="scan"><img src="icons/scan.svg" alt="">Quét thư mục</button></header>
+      <div class="tools"><h2 id="title"></h2><button id="defaults" hidden><img src="icons/refresh.svg" alt="">Khôi phục mặc định</button><button id="again"><img src="icons/refresh.svg" alt="">Quét lại</button><button id="csv" title="Xem trước CSV trên ổ ảo"><img src="icons/export.svg" alt="">Xuất CSV</button></div>
+      <div id="content">Đang tạo ổ đĩa ảo…</div>
+    </div>
+    <div class="status"><img src="icons/shield.svg" width="14" alt=""><span id="stats"></span><span>Không truy cập ổ đĩa thật</span><span>DiskLens　0.4.0</span></div>
+    <svg id="pointer" hidden width="26" height="31" viewBox="0 0 26 31" aria-hidden="true"><path d="M3 2L23 18L14 19L10 28Z" fill="#092e34" stroke="white" stroke-width="2" stroke-linejoin="round"/></svg>
+  </div>
+</div></section>
+<aside id="features"><div><h2>Tìm nơi chiếm dung lượng</h2><p>Xem thư mục lớn, bản đồ khối hai cấp, lọc theo loại tệp và tìm kiếm trên kết quả quét.</p></div><div><h2>Kiểm tra trước khi dọn</h2><p>Xem mức rủi ro và đường dẫn trước khi xác nhận. Mục không đủ điều kiện tự được loại khỏi lô xóa.</p></div><div><h2>Theo dõi thay đổi</h2><p>Lưu kết quả theo thư mục, so sánh giữa các lần quét và xuất CSV, JSON, HTML, Excel hoặc PDF.</p></div></aside>
+<h2 class="news" id="new">Mới trong 0.4.0</h2>
+<aside aria-labelledby="new"><div><h2>Quét nhanh hơn</h2><p>Thư mục cá nhân quét nhanh hơn khoảng 2 lần so với 0.3.0 khi đo với 30.000 tệp tạm.</p></div><div><h2>Duyệt bảng bằng bàn phím</h2><p>Di chuyển bằng mũi tên, mở bằng Enter, chọn bằng Space. Ctrl+K chạy lệnh và hiểu tiếng Việt không dấu.</p></div><div><h2>Giữ đúng chỗ đang xem</h2><p>Quét lại không còn đưa bạn về đầu. Đường dẫn bấm được, có nút quay lại và tiến tới.</p></div></aside></main>
+<footer><strong>DiskLens 0.4.0</strong><span>Tiếng Việt　·　English　·　简体中文　·　日本語</span></footer>
+<script src="sample.js"></script><script src="actions.js"></script><script src="views.js"></script><script src="results.js"></script><script src="desktop.js"></script><script src="experience.js"></script></html>
